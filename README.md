@@ -38,7 +38,7 @@ my-portfolio/
 
 Visit my portfolio:
 
-https://sayalijadhav29.github.io/My-Portfolio/
+https://github.com/sayalijadhav29/My-Portfolio
 
 ## How to Run Locally
 
